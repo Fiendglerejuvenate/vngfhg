@@ -1,0 +1,5 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+# Install in a separate virtual environment. Python 3.10+.
+langchain[mcp]==1.4.4
+langgraph==1.2.14
+fastmcp==4.1.0
